@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "coordbook",
+  "version": "1.1.0",
+  "name": "Coordinate Book",
+  "description": "A shared waypoint board for small servers: save your own positions locally, then push any spot to the whole team with one click. Everyone's list stays in sync through the server, so no teleport commands and no cheating are involved. Own entries are plain text in config/coordinatebook.txt; the team board lives in coordbook-team.txt next to the server jar. UI text follows the game language.\n\n给小服务器用的共享路点板：自己的坐标存在本地，任何位置都能一键推到全队，服务端负责同步，不需要传送指令也不破坏平衡。自己的记录是 config/coordinatebook.txt 里的纯文本，队伍路点存在服务端根目录的 coordbook-team.txt。界面文字跟随游戏语言。",
+  "authors": [
+    "GangYiDan"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "jikui.coordbook.CoordBookServer"
+    ],
+    "client": [
+      "jikui.coordbook.CoordinateBookClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "26.3",
+    "fabric-screen-api-v1": "*",
+    "fabric-networking-api-v1": "*"
+  }
+}
